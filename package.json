@@ -1,6 +1,6 @@
 {
   "name": "@vasakgroup/plugin-drag-and-drop-wayland",
-  "version": "2.1.1",
+  "version": "2.1.2",
   "author": "Joaquin (Pato) Decima <jdecima@vasak.net.ar>",
   "description": "A Tauri plugin for drag-and-drop on Wayland.",
   "type": "module",
@@ -22,13 +22,13 @@
     "pretest": "bun run build"
   },
   "dependencies": {
-    "@tauri-apps/api": "^2.11.1"
+    "@tauri-apps/api": "^2.13.0"
   },
   "devDependencies": {
-    "@rollup/plugin-typescript": "^12.3.0",
-    "rollup": "^4.62.2",
+    "@rollup/plugin-typescript": "^12.3.1",
+    "rollup": "^4.70.1",
     "typescript": "^5.9.3",
-    "tslib": "^2.8.1"
+    "tslib": "^2.9.1"
   },
   "repository": {
     "url": "https://github.com/Vasak-OS/tauri-plugin-drag-and-drop-wayland.git",
